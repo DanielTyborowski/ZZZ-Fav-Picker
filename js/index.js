@@ -1,7 +1,6 @@
 'use strict';
 
 import dom from "./dom.js";
-
 import grid from "./grid.js";
 import selection from "./selection.js";
 

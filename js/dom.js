@@ -69,8 +69,7 @@ const dom = {
     },
 
     appendEventListeners() {
-
-
+        
         elements.agentGrid.addEventListener('click', (e) => {
             const cell = e.target.closest('.cell, .fav-cell');
             if (!cell) return;
