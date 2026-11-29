@@ -716,5 +716,27 @@
         "season": 3,
         "version": "3.4",
         "voidHunter": true
+    },
+    {
+        "name": "Cecilia",
+        "img": "img/agents/Icon_Cecilia.png",
+        "rank": "S",
+        "attribute": "Wind",
+        "speciality": "Support",
+        "faction": "Angels of Delusion",
+        "season": 3,
+        "version": "3.5",
+        "voidHunter": false
+    },
+    {
+        "name": "Hugie",
+        "img": "img/agents/Icon_Hugie.png",
+        "rank": "S",
+        "attribute": "Ice",
+        "speciality": "Rupture",
+        "faction": "Ridu Times",
+        "season": 3,
+        "version": "3.5",
+        "voidHunter": false
     }
 ]
